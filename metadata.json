@@ -1,0 +1,6 @@
+{
+  "name": "Berdikari Cell Payment",
+  "description": "Aplikasi pembayaran, manajemen invoice, dan pencatatan kasir untuk Berdikari Cell Kalibata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
